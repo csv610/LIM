@@ -1,0 +1,40 @@
+# Build artifacts
+build/
+bin/
+lib/
+
+# Object files
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+install_manifest.txt
+compile_commands.json
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+input.off
+output.off
+benchmark_*.off
+test_steps
+dense_mesh_example
+energy_benchmark
+lim_viewer
