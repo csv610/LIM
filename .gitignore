@@ -5,12 +5,13 @@ lib/
 
 # Object files
 *.o
-*.obj
 *.a
 *.lib
 *.so
 *.dylib
 *.dll
+*.obj
+!data/*.obj
 
 # CMake
 CMakeCache.txt
